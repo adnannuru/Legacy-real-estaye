@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grand Legacy Real Estate</title>
+
+<style>
+:root {
+  --cream: #F5EFE5;
+  --brown: #241C18;
+  --gold: #A7835B;
+  --white: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--cream);
+  color: var(--brown);
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd2c2;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--brown);
+  margin-left: 25px;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 85vh;
+  padding: 80px 8%;
+  display: flex;
+  align-items: center;
+  background:
+  linear-gradient(90deg, rgba(36,28,24,.85), rgba(36,28,24,.1)),
+  url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=80');
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero small {
+  color: #e0c29e;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(40px, 6vw, 75px);
+  line-height: 1.1;
+  margin: 25px 0;
+}
+
+.hero p {
+  max-width: 480px;
+  margin-bottom: 35px;
+  color: #eee;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: white;
+  padding: 15px 30px;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--brown);
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 90px 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title small {
+  color: var(--gold);
+  letter-spacing: 3px;
+}
+
+.section-title h2 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  margin-top: 10px;
+}
+
+.properties {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  overflow: hidden;
+  transition: .4s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px #241c1815;
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 25px;
+}
+
+.card-content h3 {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: var(--gold);
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.about {
+  background: #EAE0D2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about img {
+  width: 100%;
+}
+
+.about h2 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  margin: 20px 0;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  margin: 20px 0 30px;
+}
+
+footer {
+  background: var(--brown);
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+@media(max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav a {
+    margin: 0 8px;
+  }
+
+  .hero {
+    min-height: 70vh;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 65px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">GRAND <span>LEGACY</span></div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#properties">Properties</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <small>Luxury Real Estate · Addis Ababa</small>
+    <h1>Discover a Place That Feels Like Home.</h1>
+    <p>
+      Exceptional properties. Timeless elegance.
+      Find your next home with a new vision of luxury living.
+    </p>
+    <a href="#properties" class="btn">Explore Properties</a>
+  </div>
+</section>
+
+<section id="properties">
+  <div class="section-title">
+    <small>OUR COLLECTION</small>
+    <h2>Featured Properties</h2>
+  </div>
+
+  <div class="properties">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80">
+      <div class="card-content">
+        <h3>Luxury Modern Villa</h3>
+        <p>Elegant architecture · Spacious living</p>
+        <div class="price">Contact for Price</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80">
+      <div class="card-content">
+        <h3>Premium Apartment</h3>
+        <p>Modern comfort · Prime location</p>
+        <div class="price">Contact for Price</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80">
+      <div class="card-content">
+        <h3>Exclusive Residence</h3>
+        <p>Luxury lifestyle · Refined design</p>
+        <div class="price">Contact for Price</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80">
+
+  <div>
+    <small>ABOUT US</small>
+    <h2>Where Elegance Meets Excellence</h2>
+    <p>
+      Discover exceptional real estate opportunities
+      and experience a more refined approach to finding
+      your perfect property.
+    </p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-title">
+    <small>LET'S CONNECT</small>
+    <h2>Find Your Dream Property</h2>
+  </div>
+
+  <p>Contact us to explore available properties and opportunities.</p>
+  <a href="https://wa.me/251967464646" class="btn">Contact on WhatsApp</a>
+</section>
+
+<footer>
+  <p>GRAND LEGACY REAL ESTATE</p>
+  <p>Luxury Living · Timeless Value</p>
+  <p>© 2026 Website Design Portfolio</p>
+</footer>
+
+</body>
+</html>
